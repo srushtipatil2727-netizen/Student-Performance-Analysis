@@ -1,0 +1,7 @@
+Student_ID,Name,Math,Science,English,Computer,Total,Average,Percentage,Grade
+1,Amit,85,80.0,75,95,335.0,83.75,83.75,A
+2,Sneha,90,92.0,88,96,366.0,91.5,91.5,A+
+3,Rahul,45,50.0,55,60,210.0,52.5,52.5,D
+4,Priya,78,75.0,80,85,318.0,79.5,79.5,B
+5,Rohit,60,79.0,65,70,274.0,68.5,68.5,C
+6,Neha,95,98.0,90,99,382.0,95.5,95.5,A+
